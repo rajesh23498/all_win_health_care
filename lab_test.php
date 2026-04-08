@@ -1,0 +1,124 @@
+<?php include("header.php") ?>
+
+
+
+<section class="page-title centred bg-color-1">
+	<div class="pattern-layer">
+		<div class="pattern-1" style="background-image: url(assets/images/shape/shape-70.html);"></div>
+		<div class="pattern-2" style="background-image: url(assets/images/shape/shape-71.html);"></div>
+	</div>
+	<div class="auto-container">
+		<div class="content-box">
+			<div class="title">
+				<h1>DIAGNOSICTIC SERVICE</h1>
+			</div>
+			<ul class="bread-crumb clearfix">
+				<li><a href="index.php">Home</a></li>
+				<li>DIAGNOSICTIC SERVICE</li>
+			</ul>
+		</div>
+	</div>
+</section>
+
+
+<section>
+	<div class="container" style="padding-top:50px;">
+		<div class="row">
+			<div class="col-md-6" style="padding-top:20px;">
+				<div class="im_i">
+					<img src="assets/images/lab1.png" style="height:300px; width:100%; padding:10px; border-radius:20px;">
+				</div>
+			</div>
+			<div class="col-md-6" style="padding:40px;">
+				<h2 class="therapy"><u>Complete Body Health Check Up Packages</u></h2>
+				<p class="p_also">We offer complete body health check up packages for you and your family, keep in mind that annual health check up is really important as we grow up, because with the growing age we become more susceptible to various diseases so complete body health check is really important to detect health problems before they become serious or incurable. Few of the packages are: </p>
+				
+			</div>
+			
+		</div>
+	</div>
+</section>
+
+
+<section>
+	<div class="container" style="padding-top:100px;">
+		<div class="row">
+			<div class="col-md-6" style="padding:40px;">
+				<h2 class="therapy"><u>Lab Tests At Home</u></h2>
+				<p class="p_also">IPortea is partnered with the top NABL certified labs in the country. We also have a team of experienced phlebotomists, who collect samples from patients’ home. Booking a lab test is quick and easy. Once a patient books a test, the phlebotomist goes as per agreed time slot and collects the blood/urine sample. These are sent to our NABL certified lab partners. Within 12-72 hours, of collecting the sample, we send out accurate reports to patients via email. (The time to receive report may vary depending upon the type of test.)</p>
+				
+			</div>
+			<div class="col-md-6">
+				<div class="im_i">
+					<img src="assets/images/third/3.png" style="height:300px; width:100%; padding:10px; border-radius:20px;">
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+
+
+
+<section style="padding-bottom:50px;">
+	<div class="container" style="padding-top:100px;">
+		<div class="row">
+			<div class="col-md-6">
+				<div class="im_i">
+					<img src="assets/images/lab1.png" style="height:300px; width:100%; padding:10px; border-radius:20px;">
+				</div>
+			</div>
+			<div class="col-md-6" style="padding:40px;">
+				<h2 class="therapy"><u>How Can We Help?</u></h2>
+				<p class="p_also">If you need any regular lab tests or complete body health check up package, send us a request and we will send a phlebotomist home. Our highly qualified phlebotomist will collect lab samples from your home or office at your convenient time. Also, reports will be delivered to you via email. Reliability of the reports is assured with our NABL certified partners    </p>	
+			</div>
+			
+		</div>
+	</div>
+</section>
+
+<!-- ============================================================== -->
+
+<section class="contact-section" style="background-color:#ffe3ca;">
+	<div class="auto-container">
+		<div class="row clearfix" >
+			<div class="col-lg-6 col-md-12 col-sm-12 form-column">
+				<div class="form-inner">
+					<div class="sec-title">                       
+						<h2>Appointment Now</h2>
+					</div>
+					<form method="post" action="#" id="contact-form" class="default-form">
+						<input type="hidden" name="_token" value="">
+						<div class="row clearfix">
+							<div class="col-lg-6 col-md-6 col-sm-12 form-group">
+								<input type="text" name="name" id="name" placeholder="Enter Your name" required="">							
+							</div>
+							<div class="col-lg-6 col-md-6 col-sm-12 form-group">
+								<input type="email" name="email" id="email" placeholder="Enter Your email" required="">						
+							</div>
+							<div class="col-lg-6 col-md-12 col-sm-12 form-group">
+								<input type="text" name="phone" id="phone" required="" placeholder="Enter Your Phone number">				
+							</div>
+							<div class="col-lg-6 col-md-12 col-sm-12 form-group">
+								<input type="text" name="Address" id="Address" required="" placeholder="Enter Your Address ">					
+							</div>
+							<div class="col-lg-12 col-md-12 col-sm-12 form-group">
+								<textarea name="message" id="message" placeholder="Enter Your Message"></textarea>							
+							</div>
+							<div class="col-lg-12 col-md-12 col-sm-12 form-group  message-btn">
+								<button class="theme-btn-one" type="submit" name="submit-form">Send Message<i class="icon-Arrow-Right"></i></button>
+							</div>
+						</div>
+					</form>
+				</div>
+			</div>
+			<div class="col-lg-6 col-md-12 col-sm-12" >
+				<div class="ipp_img">
+					<img src="assets/images/book1.jpg" style="border-radius:10px; box-shadow: 0px 0px 10px 0px lightgray; background:white; padding:7px;">
+				</div>
+			</div>               
+		</div>
+	</div>
+</section>
+
+<?php include("footer.php") ?>
+
